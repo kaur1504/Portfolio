@@ -1,4 +1,4 @@
-export const links={Email:'mailto:kaurshubhneet15@gmail.com',LinkedIn:'https://www.linkedin.com/in/shubhneet-kaur-961aa0265/',GitHub:'https://github.com/kaur1504',LeetCode:'https://leetcode.com/u/kaur_shubh/',Portfolio:'https://kaurshubhneetportfolio.netlify.app/'}
+export const links={Email:'mailto:kaurshubhneet15@gmail.com',LinkedIn:'https://www.linkedin.com/in/shubhneet-kaur-961aa0265/',GitHub:'https://github.com/kaur1504',LeetCode:'https://leetcode.com/u/kaur_shubh/',Portfolio:'https://shubhneet-portfolio.vercel.app/'}
 export const resume='/resume/Shubhneet_Kaur_Resume.pdf'
 export const skills={'Programming':'Python, SQL, Java, JavaScript','Analytics and visualisation':'Microsoft Excel, Power BI, Tableau, Pandas, NumPy','AI/ML and business analytics':'Machine Learning, Predictive Analytics, Regression Analysis, Time Series Forecasting','Tools':'Power Automate, React.js, MySQL, Git, GitHub, Jupyter Notebook','Generative AI':'ChatGPT, Claude, Prompt Engineering, AI-Assisted Insights Generation','Practical capabilities':'Python Dashboard Development, Generative AI-assisted Application Development'}
 export const projects=[
